@@ -9,7 +9,7 @@ El sistema cuenta con dos perfiles principales: un panel de **Administrador** pa
 
 ---
 
-## ✨ Características Principales
+##  Características Principales
 
 ### 👤 Perfil de Cliente
 - **Catálogo de Productos:** Navegación fluida por categorías con filtros y ordenamiento.
@@ -24,7 +24,7 @@ El sistema cuenta con dos perfiles principales: un panel de **Administrador** pa
 - **Gestión de Pedidos (CRUD):** Visualización, filtrado y actualización del estado de los pedidos.
 - **Gestión de Usuarios (CRUD):** Administración de los roles y estados de los usuarios registrados.
 
-### 🛠️ Características Técnicas
+###  Características Técnicas
 - **Arquitectura MVC:** Código organizado y escalable gracias a Laravel.
 - **Base de Datos Relacional:** Esquema normalizado en MySQL para garantizar la integridad de los datos.
 - **Procedimientos Almacenados:** 8 Stored Procedures para optimizar consultas complejas y centralizar la lógica de negocio.
@@ -32,7 +32,7 @@ El sistema cuenta con dos perfiles principales: un panel de **Administrador** pa
 
 ---
 
-## 🚀 Guía de Inicio Rápido
+##  Guía de Inicio Rápido
 
 Sigue estos pasos para instalar y ejecutar el proyecto en tu entorno local.
 
@@ -99,7 +99,7 @@ Ahora puedes acceder a la aplicación en **http://127.0.0.1:8000**.
 
 ---
 
-## 🛠️ Stack Tecnológico
+##  Stack Tecnológico
 
 | Componente | Tecnología |
 | :--- | :--- |
